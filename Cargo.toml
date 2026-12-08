@@ -1,6 +1,6 @@
 [package]
 name = "rustSerialMonitor"
-version = "1.2.1"
+version = "1.0.0"
 edition = "2024"
 description = "Windows 串口监控托盘工具（Rust 重写）"
 license = "MIT"
