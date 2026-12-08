@@ -1,0 +1,4 @@
+# 与原作者一致：静态链接 CRT，单个 exe 可直接分发。
+# 只作用于目标产物（不含 build script / proc-macro）。
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
